@@ -1,0 +1,1 @@
+- The **Material Files** file manager ([GitHub](https://github.com/zhanghai/MaterialFiles)|[F-Droid](https://f-droid.org/en/packages/me.zhanghai.android.files/)|[Play](https://play.google.com/store/apps/details?id=me.zhanghai.android.files)) lets you add RSAF remotes in the sidebar with *Add storage → External storage*
