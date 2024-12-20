@@ -1,1 +1,4 @@
 - The **Material Files** file manager ([GitHub](https://github.com/zhanghai/MaterialFiles)|[F-Droid](https://f-droid.org/en/packages/me.zhanghai.android.files/)|[Play](https://play.google.com/store/apps/details?id=me.zhanghai.android.files)) lets you add RSAF remotes in the sidebar with *Add storage → External storage*
+- **DocumentsUI** file manager aka `com.android.documentsui` - this is actually the built-in Android file manager, you just need an "app" to add a shortcut, so you can start it easily. (Sadly, the similar "Files" app by Google does not make SAF storage easily accessible.)
+- The **Just Player** video player lets you open videos via SAF
+- The **Symphony** music player can play from SAF storage, just add a media folder in *Settings → Groove → Media folders*
