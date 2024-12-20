@@ -4,3 +4,6 @@
   - **Documentsui-shortcut** aka **Files** ([GitHub](https://github.com/QueallyTech/Documentsui-shortcut)) is another one available as open source
 - The **Just Player** video player ([GitHub](https://github.com/eneim/just-player)|[F-Droid](https://f-droid.org/de/packages/com.brouken.player/)|[Play](https://play.google.com/store/apps/details?id=com.brouken.player)) lets you open videos via SAF.
 - The **Symphony** music player ([GitHub](https://github.com/zyrouge/symphony)|[F-Droid](https://f-droid.org/en/packages/io.github.zyrouge.symphony/)|[Play](https://play.google.com/store/apps/details?id=io.github.zyrouge.symphony)) can play from SAF storage, just add a media folder in *Settings → Groove → Media folders*
+
+
+This is by no means a complete list, just some apps the authors of this Wiki page found useful.
