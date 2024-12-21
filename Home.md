@@ -1,3 +1,3 @@
 Welcome to the RSAF wiki!
 
-- [[Apps that play well with RSAF]]
+- [[Apps that work well with RSAF]]
