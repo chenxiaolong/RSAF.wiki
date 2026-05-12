@@ -6,5 +6,7 @@
 - The **Symphony** music player ([GitHub](https://github.com/zyrouge/symphony)|[F-Droid](https://f-droid.org/en/packages/io.github.zyrouge.symphony/)|[Play](https://play.google.com/store/apps/details?id=io.github.zyrouge.symphony)) can play from SAF storage, just add a media folder in *Settings → Groove → Media folders*
 - The **Musicolet Music Player**
  ([Play](https://play.google.com/store/apps/details?id=in.krosbits.musicolet)) can play from SAF storage, just add a media folder in *Settings → Songs library and tags → Folder to scan  → ADD FOLDER  → Internal Storage*
+- **Cryptomator**
+ ([Play](https://play.google.com/store/apps/details?id=org.cryptomator)|[F-Droid](https://f-droid.org/packages/org.cryptomator.lite/)) can mount encrypted volumes from SAF storage, encrypt, decrypt, download & upload files.
 
 This is by no means a complete list, just some apps the authors of this Wiki page found useful.
