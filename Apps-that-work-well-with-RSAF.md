@@ -7,6 +7,6 @@
 - The **Musicolet Music Player**
  ([Play](https://play.google.com/store/apps/details?id=in.krosbits.musicolet)) can play from SAF storage, just add a media folder in *Settings → Songs library and tags → Folder to scan  → ADD FOLDER  → Internal Storage*
 - **Cryptomator**
- ([Play](https://play.google.com/store/apps/details?id=org.cryptomator)|[F-Droid](https://f-droid.org/packages/org.cryptomator.lite/)) can mount encrypted volumes from SAF storage, encrypt, decrypt, download & upload files.
+ ([GitHub](https://github.com/cryptomator/android)|[F-Droid](https://f-droid.org/packages/org.cryptomator.lite/)|[Play](https://play.google.com/store/apps/details?id=org.cryptomator)) can mount encrypted volumes from SAF storage, encrypt, decrypt, download & upload files.
 
 This is by no means a complete list, just some apps the authors of this Wiki page found useful.
